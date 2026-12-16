@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NovaKitly — Notion Systems & AI Prompt Packs for Creators</title>
+<meta name="description" content="Ready-to-use Notion business systems, AI prompt packs and marketing copy kits for freelancers and solo creators. Instant download, one-time payment, no subscription." />
+<meta property="og:title" content="NovaKitly — Notion Systems & AI Prompt Packs" />
+<meta property="og:description" content="Copy-paste AI prompts, Notion dashboards and content kits for solo creators. Instant download." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RQKF936QPH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-RQKF936QPH');
+</script>
+<style>
+  :root{
+    --ink:#0e1013;
+    --ink-2:#15181d;
+    --card:#191d23;
+    --line:rgba(255,255,255,.08);
+    --gold:#d8b472;
+    --gold-soft:#f0dcb4;
+    --text:#f4f1ea;
+    --muted:#9aa0aa;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--ink);
+    color:var(--text);
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.55;
+  }
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px 72px}
+  header{padding:44px 0 34px;text-align:center}
+  .logo{
+    display:inline-flex;align-items:center;gap:10px;
+    font-family:'Fraunces',Georgia,serif;font-size:22px;letter-spacing:.01em;
+  }
+  .mark{
+    width:30px;height:30px;border-radius:50%;
+    background:linear-gradient(140deg,var(--gold-soft),var(--gold));
+    color:#1a1408;display:grid;place-items:center;
+    font-weight:600;font-size:15px;font-family:'Fraunces',serif;
+  }
+  h1{
+    font-family:'Fraunces',Georgia,serif;font-weight:600;
+    font-size:clamp(30px,6.2vw,46px);line-height:1.12;
+    margin:22px auto 14px;max-width:660px;letter-spacing:-.01em;
+  }
+  h1 em{font-style:italic;color:var(--gold-soft)}
+  .sub{color:var(--muted);font-size:15.5px;max-width:520px;margin:0 auto}
+  .promise{
+    display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;
+    margin-top:20px;font-size:12.5px;color:#8d939c;letter-spacing:.02em;text-transform:uppercase;
+  }
+  .promise span{display:inline-flex;align-items:center;gap:6px}
+  .dot{width:4px;height:4px;border-radius:50%;background:var(--gold);display:inline-block}
+
+  .free{
+    display:block;text-decoration:none;color:inherit;
+    margin:34px 0 8px;padding:22px 24px;border-radius:16px;
+    background:linear-gradient(135deg,rgba(216,180,114,.16),rgba(216,180,114,.04));
+    border:1px solid rgba(216,180,114,.35);
+    transition:transform .18s ease,border-color .18s ease;
+  }
+  .free:hover{transform:translateY(-2px);border-color:rgba(216,180,114,.6)}
+  .free .tag{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+  .free .t{font-family:'Fraunces',serif;font-size:20px;margin:6px 0 4px}
+  .free .d{color:var(--muted);font-size:14px}
+  .free .go{color:var(--gold-soft);font-size:14px;font-weight:500;margin-top:10px;display:inline-block}
+
+  .sec-title{
+    display:flex;align-items:baseline;gap:12px;
+    margin:44px 0 18px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7d838d;
+  }
+  .sec-title:after{content:"";flex:1;height:1px;background:var(--line)}
+
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  @media(max-width:680px){.grid{grid-template-columns:1fr}}
+
+  .card{
+    display:flex;flex-direction:column;
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:20px 20px 18px;text-decoration:none;color:inherit;
+    transition:transform .18s ease,border-color .18s ease,background .18s ease;
+  }
+  .card:hover{transform:translateY(-3px);border-color:rgba(216,180,114,.45);background:#1d222a}
+  .card .k{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);opacity:.85}
+  .card h3{font-family:'Fraunces',serif;font-weight:500;font-size:19px;line-height:1.28;margin:8px 0 8px}
+  .card p{color:var(--muted);font-size:13.5px;flex:1}
+  .card .row{display:flex;align-items:center;justify-content:space-between;margin-top:16px}
+  .price{font-size:17px;font-weight:600;color:var(--text)}
+  .price small{font-size:11px;color:#7d838d;font-weight:400;margin-left:5px;letter-spacing:.04em}
+  .cta{
+    font-size:12.5px;color:var(--gold-soft);border:1px solid rgba(216,180,114,.3);
+    padding:6px 12px;border-radius:999px;transition:background .18s ease;
+  }
+  .card:hover .cta{background:rgba(216,180,114,.14)}
+
+  .bundle{
+    margin-top:34px;padding:26px;border-radius:16px;text-align:center;
+    background:var(--ink-2);border:1px solid var(--line);
+  }
+  .bundle p{color:var(--muted);font-size:14.5px;margin:8px auto 0;max-width:470px}
+  .bundle h2{font-family:'Fraunces',serif;font-weight:500;font-size:23px}
+  .bundle a{
+    display:inline-block;margin-top:18px;padding:12px 26px;border-radius:999px;
+    background:var(--gold);color:#191308;text-decoration:none;font-weight:600;font-size:14.5px;
+    transition:filter .18s ease;
+  }
+  .bundle a:hover{filter:brightness(1.08)}
+
+  footer{margin-top:52px;padding-top:26px;border-top:1px solid var(--line);text-align:center;color:#6f757e;font-size:12.5px}
+  footer a{color:#9aa0aa;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.12)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="logo"><span class="mark">N</span> NovaKitly</div>
+    <h1>Systems that do the boring half of <em>creating</em>.</h1>
+    <p class="sub">Notion dashboards, AI prompt packs and copy kits for freelancers and solo creators — built to be used the same day you buy them.</p>
+    <div class="promise">
+      <span><i class="dot"></i>Instant download</span>
+      <span><i class="dot"></i>One-time payment</span>
+      <span><i class="dot"></i>No subscription</span>
+    </div>
+  </header>
+
+  <a class="free" href="https://novakitly.shop/free-ai-marketing-prompts/?utm_source=linkshub&utm_medium=cta&utm_campaign=free_prompts" target="_blank" rel="noopener">
+    <div class="tag">Free — no signup</div>
+    <div class="t">10 AI marketing prompts you can paste today</div>
+    <div class="d">Ad hooks, product descriptions, cold openers. Grab them, test them, keep them.</div>
+    <span class="go">Get the free pack →</span>
+  </a>
+
+  <div class="sec-title">Prompt &amp; copy packs</div>
+  <div class="grid">
+    <a class="card" href="https://novakitly.shop/product/ai-prompt-pack-for-marketing-ads/?utm_source=linkshub&utm_medium=card&utm_campaign=prompt_pack" target="_blank" rel="noopener">
+      <div class="k">AI Prompts</div>
+      <h3>120 Ad Copy Prompts</h3>
+      <p>Hooks, headlines, body copy and CTAs for Facebook &amp; TikTok. Works with ChatGPT, Claude and Gemini.</p>
+      <div class="row"><div class="price">$12<small>USD</small></div><span class="cta">View pack</span></div>
+    </a>
+
+    <a class="card" href="https://novakitly.shop/product/cold-email-outreach-template-pack/?utm_source=linkshub&utm_medium=card&utm_campaign=cold_email" target="_blank" rel="noopener">
+      <div class="k">Outreach</div>
+      <h3>Cold Email Templates That Get Replies</h3>
+      <p>Subject lines, follow-up sequences and objection replies for freelancers and agencies.</p>
+      <div class="row"><div class="price">$10<small>USD</small></div><span class="cta">View pack</span></div>
+    </a>
+
+    <a class="card" href="https://novakitly.shop/product/short-video-script-hook-pack-reels-tiktok-shorts/?utm_source=linkshub&utm_medium=card&utm_campaign=video_hooks" target="_blank" rel="noopener">
+      <div class="k">Short Video</div>
+      <h3>Hook Scripts for Reels, TikTok &amp; Shorts</h3>
+      <p>Scroll-stopping openings plus 15–60s script frameworks. Write 30 videos in an afternoon.</p>
+      <div class="row"><div class="price">$11<small>USD</small></div><span class="cta">View pack</span></div>
+    </a>
+
+    <a class="card" href="https://novakitly.shop/product/social-media-content-starter-kit/?utm_source=linkshub&utm_medium=card&utm_campaign=social_kit" target="_blank" rel="noopener">
+      <div class="k">Content</div>
+      <h3>Social Media Starter Kit</h3>
+      <p>Posting calendar, caption templates and 90 content ideas so you stop staring at a blank page.</p>
+      <div class="row"><div class="price">$24<small>USD</small></div><span class="cta">View pack</span></div>
+    </a>
+
+    <a class="card" href="https://novakitly.shop/product/email-sequence-templates-bundle/?utm_source=linkshub&utm_medium=card&utm_campaign=email_seq" target="_blank" rel="noopener">
+      <div class="k">Email</div>
+      <h3>Email Sequence Templates Bundle</h3>
+      <p>Welcome, nurture and launch sequences written for small lists that still need to convert.</p>
+      <div class="row"><div class="price">$15<small>USD</small></div><span class="cta">View pack</span></div>
+    </a>
+
+    <a class="card" href="https://novakitly.shop/product/landing-page-copy-template-kit/?utm_source=linkshub&utm_medium=card&utm_campaign=landing" target="_blank" rel="noopener">
+      <div class="k">Copywriting</div>
+      <h3>Landing Page Copy Kit</h3>
+      <p>Section-by-section templates: hero, proof, offer, FAQ. Fill the blanks, ship the page.</p>
+      <div class="row"><div class="price">$16<small>USD</small></div><span class="cta">View pack</span></div>
+    </a>
+  </div>
+
+  <div class="sec-title">Notion systems</div>
+  <div class="grid">
+    <a class="card" href="https://novakitly.shop/product/notion-business-os-content-finance-launch-system/?utm_source=linkshub&utm_medium=card&utm_campaign=notion_os" target="_blank" rel="noopener">
+      <div class="k">Notion</div>
+      <h3>The Notion Business OS</h3>
+      <p>One workspace for content, clients, finance and product launches. Duplicate in one click.</p>
+      <div class="row"><div class="price">$12<small>USD</small></div><span class="cta">View system</span></div>
+    </a>
+
+    <a class="card" href="https://novakitly.shop/product/creator-business-planner-notion-pdf/?utm_source=linkshub&utm_medium=card&utm_campaign=planner" target="_blank" rel="noopener">
+      <div class="k">Notion + PDF</div>
+      <h3>Creator Business Planner</h3>
+      <p>Yearly goals, weekly planner and a simple revenue tracker — digital board plus printable PDF.</p>
+      <div class="row"><div class="price">$19<small>USD</small></div><span class="cta">View system</span></div>
+    </a>
+  </div>
+
+  <div class="sec-title">For sellers &amp; freelancers</div>
+  <div class="grid">
+    <a class="card" href="https://novakitly.shop/product/ecommerce-listing-product-description-prompt-pack/?utm_source=linkshub&utm_medium=card&utm_campaign=ecom_listing" target="_blank" rel="noopener">
+      <div class="k">E-commerce</div>
+      <h3>Listing &amp; Product Description Prompts</h3>
+      <p>Titles, bullets and descriptions that survive marketplace rules and still sell.</p>
+      <div class="row"><div class="price">$9<small>USD</small></div><span class="cta">View pack</span></div>
+    </a>
+
+    <a class="card" href="https://novakitly.shop/product/freelance-proposal-quote-template-pack/?utm_source=linkshub&utm_medium=card&utm_campaign=proposal" target="_blank" rel="noopener">
+      <div class="k">Freelance</div>
+      <h3>Proposal &amp; Quote Template Pack</h3>
+      <p>Proposals, scope sheets and quote emails that get a yes without a long back-and-forth.</p>
+      <div class="row"><div class="price">$18<small>USD</small></div><span class="cta">View pack</span></div>
+    </a>
+  </div>
+
+  <div class="bundle">
+    <h2>Not sure which one fits?</h2>
+    <p>Start with the free prompt pack, see how the writing sounds, then pick the system that matches the work you already do.</p>
+    <a href="https://novakitly.shop/?utm_source=linkshub&utm_medium=cta&utm_campaign=storefront" target="_blank" rel="noopener">Browse the full store</a>
+  </div>
+
+  <footer>
+    <p>© <span id="y">2026</span> NovaKitly · <a href="https://novakitly.shop/" target="_blank" rel="noopener">novakitly.shop</a></p>
+    <p style="margin-top:8px">Digital products delivered instantly. No account required.</p>
+  </footer>
+</div>
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+  document.querySelectorAll('a[href*="novakitly.shop"]').forEach(function(a){
+    a.addEventListener('click', function(){
+      var c = 'other';
+      if (a.href.indexOf('free-ai-marketing-prompts') > -1) c = 'free_prompts';
+      else if (a.href.indexOf('/product/') > -1) c = a.href.split('/product/')[1].split('/')[0];
+      else if (a.href.indexOf('?utm_source=linkshub&utm_medium=cta') > -1) c = 'storefront';
+      if (typeof gtag === 'function') {
+        gtag('event', 'linkshub_click', { link_target: c, link_url: a.href });
+      }
+    });
+  });
+</script>
+</body>
+</html>
