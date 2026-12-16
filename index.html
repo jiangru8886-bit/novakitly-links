@@ -235,6 +235,20 @@
 </div>
 <script>
   document.getElementById('y').textContent = new Date().getFullYear();
+
+  // propagate pin/source tag (?c=pin_a1) into every outbound link as utm_content
+  (function(){
+    var tag = new URLSearchParams(location.search).get('c') || '';
+    if (!tag) return;
+    document.querySelectorAll('a[href*="novakitly.shop"]').forEach(function(a){
+      try {
+        var u = new URL(a.href);
+        u.searchParams.set('utm_content', tag);
+        a.href = u.toString();
+      } catch(e){}
+    });
+  })();
+
   document.querySelectorAll('a[href*="novakitly.shop"]').forEach(function(a){
     a.addEventListener('click', function(){
       var c = 'other';
